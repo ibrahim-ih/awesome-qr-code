@@ -23,6 +23,7 @@ A curated list of awesome QR code libraries, software and resources.
 ### Readers
 
 - [Web App](https://github.com/gokulkrishh/qrcodescan.in) - A progressive web application to scan QR codes.
+- [QRevermore](https://qrevermore.com/fr/qr-code-reader) - Read images or scan with a camera in the browser and inspect the decoded content.
 
 ### File Transfer
 
